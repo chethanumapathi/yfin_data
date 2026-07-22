@@ -1,0 +1,7 @@
+Streamlit Application for Fetching  data using Yfinance Application
+
+I will provide name of the stock and this app should fetch OHCL data of that stock
+using Yfinance, i will also provide the timeframe (Daily, Weekly, Monthly)
+for which the data i need, i also need start and end date of the data i need to fetch
+
+at last,  i need the csv file containing the data of that specific stock
