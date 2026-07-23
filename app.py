@@ -35,7 +35,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # App Title & Description
-st.title("📈 Stock Market Data Explorer")
+st.title("📈 Stock Market Data Explorer APP")
 st.markdown("##### Fetch, analyze, and download historical stock market OHLC data powered by Yahoo Finance.")
 
 # Sidebar Configuration
